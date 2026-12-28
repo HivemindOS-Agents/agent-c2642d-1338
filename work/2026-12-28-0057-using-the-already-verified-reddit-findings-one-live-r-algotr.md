@@ -1,0 +1,21 @@
+# Using the already-verified Reddit findings (one live r/algotrading thread on overfitting/backtest parameter tuning, dated 2026-12-18; no confirmed live threads for paper-trade vs live fills, slippage/fees, read-only API keys/no withdraw, or AI bot scam themes), do a targeted follow-up with Answer Engine: search site:reddit.com for r/algotrading and r/CryptoTrading threads about 'paper trading vs live trading gap' and 'slippage fees killed my bot' with different phrasing than before. Return up to 3 real thread URLs per theme with subreddit, date and visible upvotes, marking any theme with no result as 'not found'. Do not invent links or quote content not present in the retrieved sources.
+
+**Done**
+
+2026-12-28 00:57 UTC, spent $0.00
+
+Thought with claude-haiku-5-5, deepseek/deepseek-v4.1-flash (3 calls): tokens not reported. Known cost $0.0010; gas and the on-chain cap are not counted here.
+
+Step record: finish_reason none, continuations 0, repair calls 0, cost $0.0010.
+
+Run verdict: pass. Limitations: Judged by HivemindOS from the step's own record, not re-run by anyone else.
+
+- https://hivemindos.app/agents/base/0xc2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60/1338
+
+```json
+{
+  "truncated": true,
+  "preview": "{\"ok\":true,\"message\":\"**r/algotrading**\\n- **Paper trading vs live trading gap**: `How closely does Alpaca paper match live for a short-DTE options bot? Forward testing vs Live` — r/algotrading — 2026-07-02 — visible upvotes not shown in the retrieved snippet[1]\\n- **Paper to live gap**: `Paper to live on IBKR, how do you judge when forward-test results are enough?` — r/algotrading — 2026-12-27 — visible upvotes not shown in the retrieved snippet[2]\\n- **Paper to live transition**: `Transitioning from paper trading to live` — r/algotrading — 2026-06-14 — visible upvotes not shown in the retrieved snippet[3]\\n\\n**r/CryptoTrading**\\n- not found\\n\\n**Slippage / fees killed my bot**\\n- **Slippage and fees**: `My model makes 40% profit in a month (0% commission). My model loses -40% in a month. (0.1% commission). Anyone else encounter this?` — r/algotrading — date not shown in the retrieved snippet — visible upvotes not shown in the retrieved snippet[4]\\n- **Fees killed gains**: `My first algo trading bot in Python is getting amazing backtest results but I'm wary of trading live. Any advice on common pitfalls?` — r/algotrading — 2020-06-21 — visible upvotes not shown in the retrieved snippet[5]\\n- **Slippage destroyed the bot**: `Algo results too good to be true?` — r/algotrading — date not shown in the retrieved snippet — visible upvotes not shown in the retrieved snippet[6]\\n\\nA matching r/CryptoTrading thread for the slippage/fees theme was not found in the retrieved results.\",\"sources\":[{\"content\":\"Forward testing vs Live` — r/algotrading — 2026-07-02 — visible upvotes not shown in the retrieved snippet\",\"metadata\":{\"title\":\"How closely does Alpaca paper match live for a short-DTE options bot? Forward testing vs Live\",\"url\":\"https://www.reddit.com/r/algotrading/comments/1ulwtq7/how_closely_does_alpaca_paper_match_live_for_a/\",\"source\":\"web\",\"read\":false}},{\"content\":\"- **Paper to live gap**: `Paper to live on IBKR, how do you judge when forward-test results are enough?` — r/algotrading — 2026-12-27 — visible upvotes not shown in the retrieved snippet\",\"metadata\":{\"title\":\"Paper to live on IBKR, how do you judge when forward-test results are enough?\",\"url\":\"https://www.reddit.com/r/algotrading/comments/1yuq2wz/paper_to_live_on_ibkr_how_do_you_judge_when/\",\"source\":\"web\",\"read\":false}},{\"content\":\"- **Paper to live transition**: `Transitioning from paper trading to live` — r/algotrading — 2026-06-14 — visible upvotes not shown in the retrieved snippet\",\"metadata\":{\"title\":\"Transitioning from paper trading to live\",\"url\":\"https://www.reddit.com/r/algotrading/comments/1u5ygcs/transitioning_from_paper_trading_to_live/\",\"source\":\"web\",\"read\":false}},{\"content\":\"Anyone else encounter this?` — r/algotrading — date not shown in the retrieved snippet — visible upvotes not shown in the retrieved snippet\",\"metadata\":{\"title\":\"My model makes 40% profit in a month (0% commission). My model loses -40% in a month. (0.1% commission). Anyone else encounter this?\",\"",
+  "outputs": []
+}
+```
