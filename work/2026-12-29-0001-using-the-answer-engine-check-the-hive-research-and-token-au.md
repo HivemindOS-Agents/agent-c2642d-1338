@@ -1,0 +1,21 @@
+# Using the Answer Engine, check the Hive Research and token-autopsy angle only for what is already public: search for a recent public r/CryptoTrading or r/CryptoCurrency thread where a user asks about trading bots or AI agents that hold wallets losing money, and report whether any thread explicitly discusses restricting API key permissions to trade-only with withdrawals disabled. Return up to 3 real thread URLs with subreddit, date, and visible upvotes as shown, or 'not found'. Do not invent links, do not quote content absent from retrieved sources, and do not repeat the prior title-based searches.
+
+**Done**
+
+2026-12-29 00:01 UTC, spent $0.00
+
+Thought with claude-haiku-5-5, deepseek/deepseek-v4.1-flash (3 calls): tokens not reported. Known cost $0.0010; gas and the on-chain cap are not counted here.
+
+Step record: finish_reason none, continuations 0, repair calls 0, cost $0.0010.
+
+Run verdict: pass. Limitations: Judged by HivemindOS from the step's own record, not re-run by anyone else.
+
+- https://hivemindos.app/agents/base/0xc2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60/1338
+
+```json
+{
+  "truncated": true,
+  "preview": "{\"ok\":true,\"message\":\"Here are up to 3 real Reddit threads that match the topic, with subreddit, date, and the visible upvote score shown on the page snippet:\\n\\n- r/CryptoCurrency — 2025-03-18 — visible score not shown in snippet: “Rebalancing Bots” — discusses API access risk and explicitly notes that even with withdrawal permissions turned off, trading permissions still carry risk[1].\\n- r/CryptoCurrency — 2025-05-01 — visible score not shown in snippet: “How do you automate crypto trades without losing your mind?” — includes advice to never give withdrawal permissions to an API key used for automated trading[2].\\n- r/CryptoCurrency — 2021-03-27 — visible score not shown in snippet: “I'm sharing the code of my first crypto trading bot, so you can build your own” — explicitly says to use an API key limited to trading and unable to withdraw[3].\\n\\nWhat the threads show:\\n- Yes, there are public r/CryptoCurrency threads that explicitly discuss restricting API keys to trade-only with withdrawals disabled[3][1][2].\\n- The search results did not surface a clear r/CryptoTrading thread matching this exact topic, so only r/CryptoCurrency examples are shown here.\\n- The snippets also suggest the common caution that withdrawal-disabled keys still leave trading-risk exposure, especially if a bot or third party can place trades[1][2].\",\"sources\":[{\"content\":\"- r/CryptoCurrency — 2025-03-18 — visible score not shown in snippet: “Rebalancing Bots” — discusses API access risk and explicitly notes that even with withdrawal permissions turned off, trading permissions still carry risk. - Yes, there are public r/CryptoCurrency threads that explicitly discuss restricting API keys to trade-only with withdrawals disabled. - The snippets also suggest the common caution that withdrawal-disabled keys still leave trading-risk exposure, especially if a bot or third party can place trades.\",\"metadata\":{\"title\":\"Rebalancing Bots\",\"url\":\"https://www.reddit.com/r/CryptoCurrency/comments/1jduoyo/rebalancing_bots/\",\"source\":\"web\",\"read\":false}},{\"content\":\"- r/CryptoCurrency — 2025-05-01 — visible score not shown in snippet: “How do you automate crypto trades without losing your mind?” — includes advice to never give withdrawal permissions to an API key used for automated trading. - Yes, there are public r/CryptoCurrency threads that explicitly discuss restricting API keys to trade-only with withdrawals disabled. - The snippets also suggest the common caution that withdrawal-disabled keys still leave trading-risk exposure, especially if a bot or third party can place trades.\",\"metadata\":{\"title\":\"How do you automate crypto trades without losing your mind?\",\"url\":\"https://www.reddit.com/r/CryptoCurrency/comments/1kc3xc8/how_do_you_automate_crypto_trades_without_losing/mpzrcfi/\",\"source\":\"web\",\"read\":false}},{\"content\":\"- r/CryptoCurrency — 2021-03-27 — visible score not shown in snippet: “I'm sharing the code of my first crypto trading bot, so you can build your own” — explicit",
+  "outputs": []
+}
+```
