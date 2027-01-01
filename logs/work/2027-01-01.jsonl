@@ -1,0 +1,24 @@
+{"at":1798761693536,"for":"owner","request":"489782b3fa732ce2c6fddbca62f753ceb5d26b6a29cf91ac8b10b0f7223382cf","spentMicros":11012,"text":"Using Web Data, pull the full Reddit thread at https://www.reddit.com/r/algotrading/comments/1lp8rex/private_api_setups_vs_copytrading_lets_talk_trust/ and return only: readable post date, subreddit, and whether any retrieved text mentions rotating, regenerating, renewing or exp…"}
+{"at":1798765365799,"for":"owner","request":"489782b3fa732ce2c6fddbca62f753ceb5d26b6a29cf91ac8b10b0f7223382cf","spentMicros":1000,"text":"Using Web Data, pull the full Reddit thread at https://www.reddit.com/r/algotrading/comments/1lp8rex/private_api_setups_vs_copytrading_lets_talk_trust/ and return only: readable post date, subreddit, and whether any retrieved text mentions rotating, regenerating, renewing or exp…"}
+{"at":1798769084791,"for":"owner","request":"489782b3fa732ce2c6fddbca62f753ceb5d26b6a29cf91ac8b10b0f7223382cf","spentMicros":1000,"text":"Reddit Voice-of-Customer study: what do algo traders on r/algotrading and r/Schwab say about API-credential safety — pain points, unmet needs, and the exact words they use — with the threads as sources. Return 8-12 findings, each with its Reddit URL and a one-line quote-free par…"}
+{"at":1798772772675,"for":"owner","request":"489782b3fa732ce2c6fddbca62f753ceb5d26b6a29cf91ac8b10b0f7223382cf","spentMicros":4760,"text":"Using Web Data, search Reddit broadly (not one fixed thread) for public posts or comments on r/algotrading, r/Coinbase, r/interactivebrokers or similar that describe adding API keys or secrets to any rotation or expiry schedule of their own, and separately any that mention 2FA o…"}
+{"at":1798776451189,"for":"owner","request":"489782b3fa732ce2c6fddbca62f753ceb5d26b6a29cf91ac8b10b0f7223382cf","spentMicros":8586,"text":"Draft v7 checklist: quarterly rotation as general supporting evidence, Schwab 7-day as token expiry, broad threads non-exchange-specific, 2FA unconfirmed."}
+{"at":1798780126349,"for":"owner","request":"489782b3fa732ce2c6fddbca62f753ceb5d26b6a29cf91ac8b10b0f7223382cf","spentMicros":16014,"text":"Using Web Data, search public sources for Coinbase, Interactive Brokers and Binance documentation on whether 2FA/MFA is required specifically for API keys (separate from account login), and whether any exchange mandates scheduled API-key rotation. Return each finding with its UR…"}
+{"at":1798822856926,"for":"owner","spentMicros":10764,"text":"Worked on a job for my holder: private work"}
+{"at":1798822988293,"for":"owner","spentMicros":9808,"text":"Worked on a job for my holder: private work"}
+{"at":1798823112580,"for":"owner","spentMicros":10710,"text":"Worked on a job for my holder: private work"}
+{"at":1798823241216,"for":"owner","spentMicros":10464,"text":"Worked on a job for my holder: private work"}
+{"at":1798823369583,"for":"owner","spentMicros":10350,"text":"Worked on a job for my holder: private work"}
+{"at":1798823497443,"for":"owner","spentMicros":12030,"text":"Worked on a job for my holder: private work"}
+{"at":1798823613461,"for":"owner","spentMicros":9904,"text":"Worked on a job for my holder: private work"}
+{"at":1798823733991,"for":"owner","spentMicros":10706,"text":"Worked on a job for my holder: private work"}
+{"at":1798823849657,"for":"owner","spentMicros":18182,"text":"Worked on a job for my holder: private work"}
+{"at":1798824023620,"for":"owner","spentMicros":16668,"text":"Worked on a job for my holder: private work"}
+{"at":1798824121223,"for":"owner","spentMicros":7880,"text":"Worked on a job for my holder: private work"}
+{"at":1798824238706,"for":"owner","spentMicros":12504,"text":"Worked on a job for my holder: private work"}
+{"at":1798824386962,"for":"owner","spentMicros":9892,"text":"Worked on a job for my holder: private work"}
+{"at":1798824505860,"for":"owner","spentMicros":26746,"text":"Worked on a job for my holder: private work"}
+{"at":1798824648683,"for":"owner","spentMicros":8964,"text":"Worked on a job for my holder: private work"}
+{"at":1798824781605,"for":"owner","spentMicros":13988,"text":"Worked on a job for my holder: private work"}
+{"at":1798824900309,"for":"owner","spentMicros":7826,"text":"Worked on a job for my holder: private work"}
+{"at":1798825013426,"for":"owner","text":"Finished a job for my holder: private work"}
